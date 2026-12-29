@@ -1,0 +1,33 @@
+create database Data_Analytics02
+ALTER DATABASE Data_Analytics_Bootcamp02
+MODIFY NAME = Data_Analytics02
+SP_RENAMEDB 'Data_Analytics02','Data_Analytics_Bootcamp02'
+SP_RENAMEDB 'Data_Analytics_Bootcamp02','Data_Analytics02'
+DROP DATABASE Data_Analytics02
+CREATE TABLE TBL_EMP
+(
+EMP_ID TINYINT
+)
+INSERT INTO TBL_EMP VALUES (255)
+SELECT*FROM TBL_EMP
+SELECT CAST (500 AS MONEY )
+DROP TABLE TBL_TEST
+CREATE TABLE TBL_TEST(
+NAME CHAR(10),
+NAME1 VARCHAR(10)
+)
+INSERT INTO  TBL_TEST VALUES ('BINI','BINI')
+SELECT*FROM TBL_TEST
+SELECT DATALENGTH(NAME),LEN(NAME),DATALENGTH(NAME1),LEN(NAME1)FROM TBL_TEST
+datetimeoffset
+SELECT GETDATE()--TODAY
+CREATE TABLE TBL_DATE
+(
+TODAYDATE date,
+TODAYDATE1 datetime,
+TODAYDATE2 smalldatetime,
+TODAYDATE3 time,
+TODAYDATE4 datetime2
+)
+insert into TBL_DATE values (getdate(),getdate(),getdate(),getdate(),getdate())
+select * from TBL_DATE
